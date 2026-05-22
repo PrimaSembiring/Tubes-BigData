@@ -1,0 +1,16 @@
+# ignore semua
+*
+
+# kecuali folder/model
+!model/
+!model/**
+
+# kecuali notebooks
+!notebooks/
+!notebooks/**
+
+# kecuali app utama
+!app.py
+
+# include gitignore sendiri
+!.gitignore
